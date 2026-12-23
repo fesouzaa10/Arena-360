@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Documentação interna — não publicar
+NEXT_STEPS.md
+docs/ASSETS.md
+docs/BASELINE_2026-06.md
+docs/ETAPA_A_PESQUISA.md
+docs/REFERENCES.md
+docs/SKETCHUP_ASSESSMENT.md
+docs/skp-material-inventory.csv
